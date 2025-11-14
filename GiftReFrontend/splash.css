@@ -1,0 +1,137 @@
+/* Full Screen Setup */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000000; /* Black */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+}
+/* Glowing Floating Gold Boxes */
+
+.gold-box {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(255,215,0,0.35), transparent 90%);
+  animation: floatBox 6s infinite ease-in-out;
+  filter: blur(25px);
+  opacity: 0.8;
+}
+
+/* Position each box differently */
+.box1 {
+  top: 10%;
+  left: 5%;
+}
+
+.box2 {
+  bottom: 15%;
+  right: 10%;
+  animation-delay: 1.5s;
+}
+
+.box3 {
+  top: 60%;
+  left: 60%;
+  animation-delay: 3s;
+}
+.box4 {
+  bottom: 50%;
+  left: 80%;
+  animation-delay: 4.5s;
+}
+
+.box5 {
+  top: 30%;
+  right: 60%;
+  animation-delay: 2s;
+}
+
+/* Floating Movement */
+@keyframes floatBox {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-35px) scale(1.15); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+
+@keyframes goldShine {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  50% { transform: translate(-50%, -50%) rotate(180deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Center Logo */
+.logo {
+  width: 260px;
+  height: auto;
+  animation: fadeZoom 1.4s ease-in-out forwards;
+  z-index: 10;
+  border-radius: 10px; 
+  border:5px 255,215,0,0.35;
+}
+
+/* Fade + Smooth Zoom Animation */
+@keyframes fadeZoom {
+ 0% { opacity: 0; transform: translate(40px,40px) scale(0.9); }
+  100% { opacity: 1; transform: translate(0,0) scale(1); }
+}
+
+/* Elegant Gold Text Under Logo 
+.brand-name {
+  font-size: 28px;
+  font-weight: 300;
+  color: #FFD700; /* Elegant Gold 
+  margin-top: 15px;
+  letter-spacing: 4px;
+  text-align: center;
+  animation: fadeInText 2.8s ease-in-out forwards;
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+/*
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  display: flex;
+  justify-content: center;    /* Move to Right 
+  align-items: center;        /* Move to Bottom 
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Logo Position & Smooth Fade 
+.logo {
+  width: 220px;      /* Adjust size 
+  height: auto;
+  margin: 30px;
+  animation: fadeIn 1.8s ease-in-out forwards;
+  border-radius: 10px; /* Optional smooth corners 
+}
+
+ @keyframes fadeIn {
+      0% { opacity: 0; scale: 0.8; }
+      100% { opacity: 1; scale: 1; }
+    }
+
+/* Fade Animation 
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translate(40px,40px) scale(0.9); }
+  100% { opacity: 1; transform: translate(0,0) scale(1); }
+}*/
